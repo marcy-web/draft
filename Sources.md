@@ -60,7 +60,11 @@ Research
 58. Dictionary Entry, Merriam Webster, 'Industrialisation', https://www.merriam-webster.com/dictionary/industrialization
 59. Dictionary Entry, Merriam Webster, 'Colonisation', https://www.merriam-webster.com/dictionary/colonisation
 60. Article, Kristin Kerns-D’Amore for the United States Census Bureau, "Change in Marital Status Became More Common Reason for Moving from 2021 to 2022, Housing/Neighborhood Improvement Reasons Declined", 19 September 2023, https://www.census.gov/library/stories/2023/09/why-people-move.html
-61. https://www.gutenberg.org/files/47015/47015-h/47015-h.htm#ch15
+61. Book, Percival Lowell, "Mars and Its Canals", 1906, https://www.gutenberg.org/files/47015/47015-h/47015-h.htm#ch15
+62. Article, Paul Spudis, "Ice on the Bone Dry Moon", 21 December 1996, http://www.psrd.hawaii.edu/Dec96/IceonMoon.html
+63. Staff Paper, Unknown for the President's Commission, "SPACE STATION", 19 June 1998, https://clintonwhitehouse5.archives.gov/pcscb/rmo_nasa.html
+64. Article, Unknown for Deutsches Zentrum für Luft- und Raumfahrt, "The sto­ry of the ISS", Accessed 19 November 2026, https://www.dlr.de/en/research-and-transfer/projects-and-missions/iss/the-story-of-the-iss
+65. Article, Denise Chow for NBC News, "Eight nations sign NASA-led Artemis Accords to guide moon exploration", 14 October 2020, https://www.nbcnews.com/science/space/eight-nations-sign-nasa-led-artemis-accords-guide-moon-exploration-n1243398
 
 images
 1. Painting, Vincent van Gogh, Grapes, Lemons, Pears, and Apples, 1887, PD, https://www.artic.edu/artworks/64957/grapes-lemons-pears-and-apples
@@ -168,82 +172,87 @@ images
 102. Photograph, Bernard Gotfryd, Earth Day NYC, 22 April 1970, LOC No Known Restrictions, https://www.loc.gov/resource/gtfy.07717/
 103. Photograph, Prince Patel, "Red Ant Macro Photography ", 16 June 2020, Unsplash License, https://unsplash.com/photos/red-ant-on-brown-stem-in-tilt-shift-lens-L-1hBbNj4Ug
 104. Photograph, Keith Weller for the Agricultural Research Service, Flock of Sheep, 21st Century, PD, https://en.wikipedia.org/wiki/File:Flock_of_sheep.jpg
-105. Photograph, Mathias Nevière, Wasp, 16 August 2022, Unsplash License, https://unsplash.com/photos/a-bee-on-a-leaf-ToouzBZ4x8k
-106. https://commons.wikimedia.org/wiki/File:The_First_Docking_in_Space_-_GPN-2000-001344.jpg
-107. https://www.flickr.com/photos/nasacommons/9449352803/in/album-72157649059305918
-108. https://commons.wikimedia.org/wiki/File:Alan_Shepard_in_capsule_aboard_Freedom_7_before_launch.jpg
-109. https://commons.wikimedia.org/wiki/File:Apollo13_apparatus.jpg
-110. https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg
-111. https://commons.wikimedia.org/wiki/File:Mission_Operations_Control_Room_during_Apollo_9.jpg
-112. https://en.wikipedia.org/wiki/File:NASA_spacecraft_comparison.jpg
-113. https://commons.wikimedia.org/wiki/File:Mars_-_MEC-1_Prototype._LOC_2013593160.jpg
-114. https://www.pexels.com/photo/abstract-purple-flame-15577996/
-115. https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Mars_d%C3%A9sarm%C3%A9_par_V%C3%A9nus.jpg
-116. https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Dios_Marte_(Museo_del_Prado,_c._1638).jpg
-117. https://commons.wikimedia.org/wiki/File:Mars,_Venus_and_Vulcan,_by_John_Singleton_Copley.jpg
-118. https://commons.wikimedia.org/wiki/File:Perseverance_first_drive_on_Mars_2021-03-04.png
-119. https://commons.wikimedia.org/wiki/File:PIA26574-Mars-PerseveranceRover-Selfie-20250510.jpg
-120. PIA26344 https://science.nasa.gov/resource/perseverances-selfie-with-cheyava-falls/
-121. https://commons.wikimedia.org/wiki/File:Jezero_sol_0092_SuperCam_232%C2%B0_11-09_LMST.png
-122. https://science.nasa.gov/resource/ingenuitys-view-of-sand-dunes-during-flight-70/
-123. https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180058).jpg
-124. https://commons.wikimedia.org/wiki/File:Warning-burst-face.svg
-125. https://commons.wikimedia.org/wiki/File:THE_TROJAN_NUCLEAR_POWER_PLANT_ON_THE_COLUMBIA_RIVER._(FROM_THE_SITES_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS..._-_NARA_-_553829.jpg
-126. https://commons.wikimedia.org/wiki/File:James_Barry_(1741-1806)_-_Jupiter_Beguiled_by_Juno_on_Mount_Ida_-_VIS.2742_-_Sheffield_Galleries_and_Museums_Trust.jpg
-127. https://www.rawpixel.com/image/433924/nuclear-power-plants
-128. https://www.flickr.com/photos/departmentofenergy/14455577801/
-129. https://www.rawpixel.com/image/8738548/photo-image-public-domain-person-technology
-130. https://commons.wikimedia.org/wiki/File:Amazing_stories_194901.jpg
-131. https://commons.wikimedia.org/wiki/File:Industry_during_the_First_World_War_Q28236.jpg
-132. https://www.gallery.ca/collection/artwork/prometheus
-133. https://commons.wikimedia.org/wiki/File:Pygmalion_and_Galatea_MET_DT1969.jpg
-134. https://www.loc.gov/item/2015646690/
-135. https://commons.wikimedia.org/wiki/File:Charles_Louis_Lucien_Muller_The_Betrothed.jpg
-136. https://www.flickr.com/photos/nlmhmd/52362545784/
-137. https://www.gettyimages.com/detail/photo/man-in-suit-standing-against-red-background-royalty-free-image/119679205
-138. https://commons.wikimedia.org/wiki/File:Falero_Luis_Ricardo_moon_nymph.jpg
-139. https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_0.8322916666666667,w_3840,h_4612,g_auto/dpr_auto/f_auto/q_auto:eco/v1/gilded-age-political-cartoon-gettyimages-1813280?_a=BAVMn6E80
+105. Photograph, Mathias Nevière, 'Wasp', 16 August 2022, Unsplash License, https://unsplash.com/photos/a-bee-on-a-leaf-ToouzBZ4x8k
+106. Photograph, Dave Scott or Neil Armstrong for NASA, 'GEMINI-8 - GEMINI/AGENA RENDEZVOUS - OUTER SPACE', 16 March 1966, PD, https://commons.wikimedia.org/wiki/File:The_First_Docking_in_Space_-_GPN-2000-001344.jpg
+107. Photograph, Jim McDivitt for NASA, 'Ed White performs first U.S. spacewalk', 3 June 1965, PD, https://www.flickr.com/photos/nasacommons/9449352803/in/album-72157649059305918
+108. Photograph, Unknown for NASA, 'Alan Shepard in capsule aboard Freedom 7 before launch', 5 May 1961, PD, https://commons.wikimedia.org/wiki/File:Alan_Shepard_in_capsule_aboard_Freedom_7_before_launch.jpg
+109. Photograph, Fred Haise for NASA, 'Apollo13 apparatus', 15 April 1970, PD, https://commons.wikimedia.org/wiki/File:Apollo13_apparatus.jpg
+110. Photograph, Unknown for NASA, ' Launch of Friendship 7', 20 February 1962, PD, https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg
+111. Photograph, Unknown for NASA, 'Mission Control During Apollo 9', March 1969, PD, https://commons.wikimedia.org/wiki/File:Mission_Operations_Control_Room_during_Apollo_9.jpg
+112. Illustration, Davis Paul Meltzer for NASA, 'NASA spacecraft comparison', circa 1964, PD, https://en.wikipedia.org/wiki/File:NASA_spacecraft_comparison.jpg
+113. Map, Unknown for the Aeronautical Chart and Information Center, "Mars : MEC-1 Prototype.", 1962, PD, https://commons.wikimedia.org/wiki/File:Mars_-_MEC-1_Prototype._LOC_2013593160.jpg
+114. Painting, Jacques-Louis David, 'Mars désarmé par Vénus', 1824, PD, https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Mars_d%C3%A9sarm%C3%A9_par_V%C3%A9nus.jpg
+115. Painting, Diego Velázquez, 'Mars', circa 1638, PD, https://www.museodelprado.es/en/the-collection/art-work/mars/ec55aa06-b32e-481e-8ea6-22deaf2e9a25
+116. Painting, John Singleton Copley, 'Mars, Venus and Vulcan: the Forge of Vulcan', 1754, PD, https://commons.wikimedia.org/wiki/File:Mars,_Venus_and_Vulcan,_by_John_Singleton_Copley.jpg
+117. Photograph, Unknown for NASA, 'First drive test of Perseverance on Mars', 4 March 2021, PD, https://commons.wikimedia.org/wiki/File:Perseverance_first_drive_on_Mars_2021-03-04.png
+118. Photograph, Unknown for NASA, 'Perseverance Selfie', 10 May 2025, PD, https://commons.wikimedia.org/wiki/File:PIA26574-Mars-PerseveranceRover-Selfie-20250510.jpg
+119. Photograph, Unknown for NASA, "Perseverance’s Selfie With ‘Cheyava Falls’", 23 July 2024, PD, https://science.nasa.gov/resource/perseverances-selfie-with-cheyava-falls/
+120. Photograph, Unknown for NASA, 'Séítah', 24 May 2021, PD, https://commons.wikimedia.org/wiki/File:Jezero_sol_0092_SuperCam_232%C2%B0_11-09_LMST.png
+121. Photograph, Unknown for NASA, "Ingenuitys View of Sand Dunes During Flight 70", 22 December 2023, PD, https://science.nasa.gov/resource/ingenuitys-view-of-sand-dunes-during-flight-70/
+122. Photograph, Bill Ingals for NASA, 'Perseverance Rover Lands on Mars', 18 February 2021, PD, https://commons.wikimedia.org/wiki/File:NASA_Perseverance_Rover_Lands_on_Mars_(NHQ202102180058).jpg
+123. Vector, Repeater-reclaim, 'Pressure Hazard Warning', 1 May 2021, PD, https://commons.wikimedia.org/wiki/File:Warning-burst-face.svg
+124. Photograph, Unknown for the Environmental Protection Agency, "The Trojan Nuclear Power Plant on the Columbia River", September 1972, PD, https://commons.wikimedia.org/wiki/File:THE_TROJAN_NUCLEAR_POWER_PLANT_ON_THE_COLUMBIA_RIVER._(FROM_THE_SITES_EXHIBITION._FOR_OTHER_IMAGES_IN_THIS..._-_NARA_-_553829.jpg
+125. Painting, James Barry, 'Jupiter Beguiled by Juno on Mount Ida', circa 1790s, PD, https://commons.wikimedia.org/wiki/File:James_Barry_(1741-1806)_-_Jupiter_Beguiled_by_Juno_on_Mount_Ida_-_VIS.2742_-_Sheffield_Galleries_and_Museums_Trust.jpg
+126. Photograph, Carol M. Highsmith, 'Nuclear Power Plant', circa 1980-2006, PD, https://www.loc.gov/pictures/collection/highsm/item/2011631213/
+127. Photograph, Unknown for the U.S. Department of Energy, 'MAINTENANCE WORKERS DRESSED IN SUPPLIED AIRSUITS WORKING ON THE X4 RETRIEVER SYSTEM IN BUILDING 707.', circa 1993, PD, https://www.flickr.com/photos/departmentofenergy/14455577801/
+128. Photograph, Ed Westcott for the U.S. Department of Energy, 'Isotope Exhibit Museum of Atomic Energy 1949 Oak Ridge', 1949, PD, https://www.rawpixel.com/image/8738548/photo-image-public-domain-person-technology
+129. Magazine Cover, J. Allen St. John for Ziff-Davis Publishing, 'Cover of Amazing Stories, January 1949', 1949, PD, https://commons.wikimedia.org/wiki/File:Amazing_stories_194901.jpg
+130. Photograph, George P. Lewis for Unknown, 'The Employment of Women in Britain, PD, September 1918, https://www.iwm.org.uk/collections/item/object/205213672
+131. Painting, Otto Greiner, 'Prometheus', 1909, PD, https://www.gallery.ca/collection/artwork/prometheus
+132. Painting, Jean-Léon Gérôme, 'Pygmalion and Galatea', circa 1890, PD, https://commons.wikimedia.org/wiki/File:Pygmalion_and_Galatea_MET_DT1969.jpg
+133. Theatre Poster, Jim Thorpe for the Worms Theatre Center, 1977, No known restrictions on publication, https://www.loc.gov/item/2015646690/
+134. Painting, Charles Louis Müller, 'The Betrothed', 19th century, PD, https://commons.wikimedia.org/wiki/File:Charles_Louis_Lucien_Muller_The_Betrothed.jpg
+135. Poster, Unknown for the National Institute of Health, 'Animal Research Will Make Gene Therapy Happen', circa 1980, PD, https://www.flickr.com/photos/nlmhmd/52362545784/
+136. Photograph, Tom Kelley, 'Man in suit standing against red background', circa 1975, PD, https://www.gettyimages.com/detail/photo/man-in-suit-standing-against-red-background-royalty-free-image/119679205
+137. Painting, Luis Ricardo Falero, 'Moon Nymph', 1883, PD, https://commons.wikimedia.org/wiki/File:Falero_Luis_Ricardo_moon_nymph.jpg
+138. Illustration, Thomas Nast, "THE 'BRAINS' that achieved the Tammany victory at the Rochester Democratic Convention, 1871, PD, https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_0.8322916666666667,w_3840,h_4612,g_auto/dpr_auto/f_auto/q_auto:eco/v1/gilded-age-political-cartoon-gettyimages-1813280?_a=BAVMn6E80
 	1. details !! https://www.loc.gov/pictures/item/2002723257/
-140. https://commons.wikimedia.org/wiki/File:Francesco_Hayez_-_Meditation_on_the_History_of_Italy_-_WGA11216.jpg
-141. https://commons.wikimedia.org/wiki/File:Jean_d%27Ylen_-_Poster_Marsala_Florio.jpg
-142. https://commons.wikimedia.org/wiki/File:Apollo_16_crew.jpg
-143. https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101454223-img
-144. - https://commons.wikimedia.org/wiki/File:Isaac_Israels_-_Woman_before_%27%27Sunflowers%27%27_by_van_Gogh,_1917.JPG
-145. https://archive.org/details/delaterrelalu00vern/page/80/mode/2up
-	1. page 80 (269/373)
-146. https://commons.wikimedia.org/wiki/File:Artemis_program_(solid_contrast_with_wordmark).svg
-147. https://pxhere.com/en/photo/1053468
-148. https://www.getty.edu/art/collection/object/106RJP
-149. https://commons.wikimedia.org/wiki/File:Ocean_world_Earth.jpg
-150. https://commons.wikimedia.org/wiki/File:Poster_-_New_Moon_(1940)_01.jpg
-151. https://commons.wikimedia.org/wiki/File:American_Airlines_Over_The_World_poster_by_Edward_McKnight_Kauffer_(1947).jpg
-152. https://commons.wikimedia.org/wiki/File:Sapho_(Jean-Baptiste_Regnault)_-_Nationalmuseum_-_19195.tif
-153. https://commons.wikimedia.org/wiki/File:Joan_of_Arc_WWI_lithograph2.jpg
-154. https://en.wikipedia.org/wiki/File:Planet_stories_1940fal.jpg
-155. https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_check-green.svg
-156. https://www.loc.gov/item/91726511/
-157. https://www.gettyimages.com/detail/photo/couple-smiling-portrait-royalty-free-image/119679134
-158. pbr texture - https://cc0-textures.com/t/cc0t-fabric-018
-159. https://www.loc.gov/item/2010715112/
-160. https://commons.wikimedia.org/wiki/File:Arnold_Boecklin-fiedelnder_Tod.jpg
-161. https://en.wikipedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg
-162. https://wellcomecollection.org/works/tcwntb58/images?id=qb3pq5z7
-163. https://www.si.edu/object/portrait-rosalba-peale:saam_1978.71
-164. https://wellcomecollection.org/works/apax9765/images?id=vz5m96jr
-165. https://commons.wikimedia.org/wiki/File:%22Wash_your_hands_before_touching_your_eyes%22_-_NARA_-_516048_-_retouched.jpg
-166. https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29_-_film_poster.jpg
-167. https://commons.wikimedia.org/wiki/File:Atlantic_City%E2%80%94_America%E2%80%99s_All-Year_Resort,_Pennsylvania_Railroad,_painting_by_Edward_Mason_Eggleston.jpg
-168. https://www.digitalcommonwealth.org/search/commonwealth:4x51hx37g
-169. https://commons.wikimedia.org/wiki/File:JPL_Visions_of_the_Future,_Europa.jpg
-170. https://commons.wikimedia.org/wiki/File:King_Kong_1933_Danish_movie_poster.jpg
-171. https://www.digitalcommonwealth.org/search/commonwealth:6d570t94r
-172. https://www.webumenia.sk/en/dielo/SVK:SNG.K_8565
-173. solar system scope sun 8k
-174. https://www.getty.edu/art/collection/object/103QRT
-175. https://www.loc.gov/resource/cph.3f05399/
-176. https://www.rawpixel.com/image/2822649/free-illustration-image-art-deco-vintage-woman
-177. https://www.digitalcommonwealth.org/search/commonwealth:8623j249x
-178. https://commons.wikimedia.org/wiki/File:George_Bellows_(American,_1882-1925)_-_Stag_at_Sharkey%27s_-_1922.1133_-_Cleveland_Museum_of_Art.jpg
+139. Painting, Francesco Hayez, ' La Meditazione', 1851, PD, https://commons.wikimedia.org/wiki/File:Francesco_Hayez_-_Meditation_on_the_History_of_Italy_-_WGA11216.jpg
+140. Advertisement, Jean d'Ylen for Marsala Florio, 'Marsala Florio Poster', 1922, PD, https://commons.wikimedia.org/wiki/File:Jean_d%27Ylen_-_Poster_Marsala_Florio.jpg
+141. Photograph, Unknown for NASA, 'APOLLO XVI (PORTRAITS)', 12 January 1972, PD, https://images.nasa.gov/details/s72-16660
+142. Poster, Unknown for the National Institute of Health, 'Fish is a brain food: give it some thought', circa 1970-1989, PD, https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101454223-img
+143. Painting, Isaac Israëls, 'Femme devant "Les Tournesols" de van Gogh', 1917, PD, https://commons.wikimedia.org/wiki/File:Isaac_Israels_-_Woman_before_%27%27Sunflowers%27%27_by_van_Gogh,_1917.JPG
+144. Illustration, Émile Bayard, & Engraving, Hildibrand, for J. Hetzel et Cie, 'Voilà donc comment.', 1872, PD, https://archive.org/details/delaterrelalu00vern/page/80/mode/2up
+145. Insignia, Unknown for NASA, 'Artemis Insignia', November 2022, PD, https://commons.wikimedia.org/wiki/File:Artemis_program_(solid_contrast_with_wordmark).svg
+146. Photograph, Wendy Corniquet, 'Mom, Dad, Baby', circa 2016, CC0, https://pxhere.com/en/photo/1053468
+147. Photograph, Lewis W. Hine, 'Steamfitter, or Mechanic and Steam Pump', 1921, PD, https://www.getty.edu/art/collection/object/106RJP
+148. Photograph, Apollo 11 Crew for NASA, 'AS11-36-5348', 17 July 1969, PD, https://commons.wikimedia.org/wiki/File:Ocean_world_Earth.jpg
+149. Movie Poster, Unknown for Tooker Litho Co., 'New Moon Poster', 1940, PD, https://commons.wikimedia.org/wiki/File:Poster_-_New_Moon_(1940)_01.jpg
+150. Advertisement, Edward McKnight Kauffer for American Airlines, 'American Airlines Over The World', 1947, PD, https://commons.wikimedia.org/wiki/File:American_Airlines_Over_The_World_poster_by_Edward_McKnight_Kauffer_(1947).jpg
+151. Painting, Jean-Baptiste Regnault, 'Sapho', 19th Century, PD, https://commons.wikimedia.org/wiki/File:Sapho_(Jean-Baptiste_Regnault)_-_Nationalmuseum_-_19195.tif
+152. Lithograph, William Haskell Coffin for the United States Treasury Department, 'Joan of Arc Lithograph', 1918, PD, https://commons.wikimedia.org/wiki/File:Joan_of_Arc_WWI_lithograph2.jpg
+153. https://en.wikipedia.org/wiki/File:Planet_stories_1940fal.jpg
+154. https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_check-green.svg
+155. https://www.loc.gov/item/91726511/
+156. https://www.gettyimages.com/detail/photo/couple-smiling-portrait-royalty-free-image/119679134
+157. https://www.loc.gov/item/2010715112/
+158. https://commons.wikimedia.org/wiki/File:Arnold_Boecklin-fiedelnder_Tod.jpg
+159. https://en.wikipedia.org/wiki/File:Vincent_van_Gogh_-_The_Church_in_Auvers-sur-Oise,_View_from_the_Chevet_-_Google_Art_Project.jpg
+160. https://wellcomecollection.org/works/tcwntb58/images?id=qb3pq5z7
+161. https://www.si.edu/object/portrait-rosalba-peale:saam_1978.71
+162. https://wellcomecollection.org/works/apax9765/images?id=vz5m96jr
+163. https://commons.wikimedia.org/wiki/File:%22Wash_your_hands_before_touching_your_eyes%22_-_NARA_-_516048_-_retouched.jpg
+164. https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29_-_film_poster.jpg
+165. https://commons.wikimedia.org/wiki/File:Atlantic_City%E2%80%94_America%E2%80%99s_All-Year_Resort,_Pennsylvania_Railroad,_painting_by_Edward_Mason_Eggleston.jpg
+166. https://www.digitalcommonwealth.org/search/commonwealth:4x51hx37g
+167. https://commons.wikimedia.org/wiki/File:JPL_Visions_of_the_Future,_Europa.jpg
+168. https://commons.wikimedia.org/wiki/File:King_Kong_1933_Danish_movie_poster.jpg
+169. https://www.digitalcommonwealth.org/search/commonwealth:6d570t94r
+170. https://www.webumenia.sk/en/dielo/SVK:SNG.K_8565
+171. https://www.getty.edu/art/collection/object/103QRT
+172. https://www.loc.gov/resource/cph.3f05399/
+173. https://www.rawpixel.com/image/2822649/free-illustration-image-art-deco-vintage-woman
+174. https://www.digitalcommonwealth.org/search/commonwealth:8623j249x
+175. https://commons.wikimedia.org/wiki/File:George_Bellows_(American,_1882-1925)_-_Stag_at_Sharkey%27s_-_1922.1133_-_Cleveland_Museum_of_Art.jpg
+176. https://commons.wikimedia.org/wiki/File:The_story_of_the_sun,_moon,_and_stars_%281898%29_%2814778871325%29.jpg
+177. Poster, Unknown for the U.S. Department of Public Health, Education, and Welfare, 'Parents of Earth, are your children fully immunized?', circa 1977, PD, https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437666-img
+178. Painting, Gustave Courbet, "L'Origine du monde", 1866, PD, https://en.wikipedia.org/wiki/File:Origin-of-the-World.jpg
+179. Poster, Ub Iwerks for Celebrity Collections, 'Mickey Mouse Poster', 1928, PD, https://commons.wikimedia.org/wiki/File:Mickey_Mouse_(poster_version).svg
+180. Painting, Heinrich Lossow, "Die Versündigung", circa 1880, PD, https://commons.wikimedia.org/wiki/File:Heinrich_Lossow_-_Die_Vers%C3%BCndigung.jpg
+181. Poster, Unknown for U.S. Department of Health and Human Services, circa 1980, PD, https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101437720-img
+182. Screencap, Ub Iwerks for Disney Cartoons, 'Mickey Mouse in Plane Crazy', 1928, PD, https://commons.wikimedia.org/wiki/File:Mickey_Mouse_in_Plane_Crazy_(1928).jpg
+183. Painting, René Magritte, 'Les Amants', 1928, PD, https://en.wikipedia.org/wiki/File:Ren%C3%A9_Magritte_-_The_Lovers_(Les_Amants)_1928.jpg
+184. Painting, Anonymous, 'Portrait of a Young Woman in White', circa 1798, PD, https://www.nga.gov/artworks/46593-portrait-young-woman-white
 
 models
 
@@ -436,6 +445,24 @@ models
 187. https://ares.jsc.nasa.gov/astromaterials3d/sample-details.htm?sample=12019-0
 188. "Bench Chair" (https://skfb.ly/pzPM7) by local.yany is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 189. https://sketchfab.com/3d-models/venus-de-milo-aphrodite-of-milos-53082b5d6cef4c34a9701a2a24f58075
+190. https://www.cgtrader.com/free-3d-models/plant/grass/grass-pack-729515b2-08cf-434b-a6cd-5e63580ba889
+191. https://poly.cam/capture/f222fa60-5489-4925-a7b5-bedd621caa53
+192. https://blendswap.com/blend/19984
+193. https://sketchfab.com/3d-models/swat-operator-remastered-732d2eec5a0c456bafedd08af35134c3
+194. "Saturn V" () by BoldlyBuilding is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+195. "Futuristic racing car - "Molnia"" (https://skfb.ly/6TCWL) by TuppsM is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+196. "NASA SLS Block 1 Crew V4" (https://skfb.ly/pLw6C) by Clarence365 is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+197. "Rylek's Raiders: Predator class galleon" (https://skfb.ly/oyxrF) by Gwyvern is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+198. "Starlet Sleep" (https://skfb.ly/p8IsU) by Vasian-Digital3D is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+199. "S.W.A.T. Operator- 4k Followers Special Remaster" (https://skfb.ly/oBpzo) by SpatialNeglect is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+200. https://sketchfab.com/3d-models/hanging-flag-united-states-d48ab770727c48a8889dd6e3e6250c07
+201. https://science.nasa.gov/3d-resources/curiosity-rover-msl/
+	1. the dirty one
+202. "Blender Chan!" (https://skfb.ly/6nyMU) by SearKitchen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+203. "Mercury- Redstone Launch Vehicle" (https://skfb.ly/6RYVF) by Stanley Creative is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+204. "North American X-15 Plane" (https://skfb.ly/6DRAu) by cmoreau is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+205. "Star Wars: The Clone Wars: Venator Prefab" (https://skfb.ly/onLrD) by ShineyFX is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+206. "RSH-12 revolver" (https://skfb.ly/oHI9v) by MCTav1sh is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 Moving Images
 1. https://archive.org/details/ChallengerDisaster
@@ -448,6 +475,11 @@ Moving Images
 
 Sound Effects
 1. https://freesound.org/people/andersmmg/sounds/573990/
+
+Textures
+1. https://www.cgbookcase.com/textures/fingerprints-01
+2. https://cc0-textures.com/t/cc0t-fabric-018
+3. solar system scope sun 8k
 
 
 
@@ -482,3 +514,7 @@ special thanks
 	blendkit
 	polyhaven
 	ambientcg
+
+
+
+https://hot4share.com/uxra0of1py3c/SPACESUITS.rar.html
